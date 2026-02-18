@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Cloak Of Invisability</title>
+</head>
+<body>
+	<center>
+    <button onclick="Cloak()">Put on the robe</button>
+    </center>
+    <script>
+      var urlObj1 = new window.URL(window.location.href);
+      var url1 = "https://englishstudy-dusky.vercel.app/";
+      if (url1) {
+        var win1;
+        function Cloak() {
+          if (win1) {
+            win.focus();
+          } else {
+            win = window.open();
+            win.document.body.style.margin = '0';
+            win.document.body.style.height = '100vh';
+            var iframe = win.document.createElement('iframe');
+            iframe.style.border = 'none';
+            iframe.style.width = '100%';
+            iframe.style.height = '100%';
+            iframe.src = url1;
+            win.document.body.appendChild(iframe);
+          } 
+        };
+      }
+ 
+    </script>
+</body>
+</html>
